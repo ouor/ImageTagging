@@ -1,0 +1,21 @@
+{
+    "name": "image-tagger-app",
+    "version": "1.0.0",
+    "description": "Image Tagger with Active Learning",
+    "main": "electron/main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev": "concurrently \"npm run dev:front\" \"electron .\"",
+        "dev:front": "cd front && npm run dev",
+        "postinstall": "cd front && npm install"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2",
+        "electron": "^28.2.0"
+    },
+    "dependencies": {
+        "sass": "^1.97.1",
+        "sass-loader": "^16.0.6",
+        "vue-virtual-scroller": "^1.1.2"
+    }
+}
